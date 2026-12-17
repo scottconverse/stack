@@ -5,7 +5,7 @@
 **One skill to install them all.**
 
 `/stack` installs [Longhand](https://github.com/Wynelson94/longhand),
-[Context-Mode](https://github.com/scottconverse/context-mode), and
+[Context-Mode](https://github.com/mksglu/context-mode), and
 [Hardgate](https://github.com/scottconverse/hardgate) as a coordinated
 Claude Code stack — with timestamped config backup, per-tool idempotency
 guards, and a hardened post-install verification checklist.

@@ -279,6 +279,12 @@
 </head>
 <body>
 
+<div class="container" style="padding-top:24px">
+  <div class="callout">
+    <strong>Archived October 17, 2026.</strong> This was the first-generation bundle (Longhand, Context-Mode, hardgate, <code>verify.py</code>). Nothing from it was ported: the harness-enforced layer it reached for now lives in <a href="https://github.com/scottconverse/claude-hook-kit">claude-hook-kit</a> (per-project hooks with parity tests), and the prose layer in <a href="https://github.com/scottconverse/dev-rigor-stack-lite">dev-rigor-stack-lite</a>. All files remain readable here. This repository is read-only; history and issues are preserved.
+  </div>
+</div>
+
 <!-- ══════════════════════ HERO ══════════════════════ -->
 <div class="hero">
   <div class="container">
@@ -324,7 +330,7 @@
         <div class="card-icon blue">🔲</div>
         <h3>Context-Mode</h3>
         <p style="margin-bottom:6px">Sandboxes tool output. Raw command results are processed outside the context window. Sessions run longer. Claude stops forgetting earlier parts of the conversation.</p>
-        <p style="font-size:12px;color:var(--muted)">By <a href="https://github.com/scottconverse" style="color:var(--accent)">scottconverse</a> · <a href="https://github.com/scottconverse/context-mode" style="color:var(--accent)">github.com/scottconverse/context-mode</a></p>
+        <p style="font-size:12px;color:var(--muted)">By <a href="https://github.com/mksglu" style="color:var(--accent)">mksglu</a> · <a href="https://github.com/mksglu/context-mode" style="color:var(--accent)">github.com/mksglu/context-mode</a></p>
         <span class="tag tag-blue">Context Layer</span>
       </div>
       <div class="card">
@@ -449,7 +455,7 @@
 <!-- ══════════════════════ QUICK START ══════════════════════ -->
 <section>
   <div class="container">
-    <div class="section-label">Quick Start</div>
+    <div class="section-label">Quick Start · Historical</div>
     <h2>Two ways to install</h2>
     <p class="lead">Requires Python 3.10+, Node.js 18+, and the Claude Code CLI. Pick the path that fits your workflow.</p>
 
@@ -524,7 +530,7 @@
   <div class="container">
     <div class="section-label">Technical Specs</div>
     <h2>Under the hood</h2>
-    <p class="lead">Tested against these specific versions. Pin if you need reproducibility.</p>
+    <p class="lead">Tested against these specific versions (last validated 2026-04-24). Pin if you need reproducibility.</p>
 
     <table>
       <thead>
@@ -538,13 +544,13 @@
       <tbody>
         <tr>
           <td>Longhand</td>
-          <td>0.5.5</td>
-          <td><code>pip install longhand==0.5.5</code></td>
+          <td>0.8.1</td>
+          <td><code>pip install longhand==0.8.1</code></td>
           <td>SessionEnd, UserPromptSubmit</td>
         </tr>
         <tr>
           <td>Context-Mode</td>
-          <td>1.6.0</td>
+          <td>1.6.1</td>
           <td><code>node install.js</code> from local clone</td>
           <td>PreToolUse (Bash, Read, WebFetch + 6 more)</td>
         </tr>
@@ -614,9 +620,9 @@
     <div class="footer-links">
       <a href="https://github.com/scottconverse/stack">GitHub</a>
       <a href="https://github.com/Wynelson94/longhand">Longhand</a>
-      <a href="https://github.com/scottconverse/context-mode">Context-Mode</a>
+      <a href="https://github.com/mksglu/context-mode">Context-Mode</a>
       <a href="https://github.com/scottconverse/hardgate">Hardgate</a>
-      <a href="../LICENSE">MIT License</a>
+      <a href="https://github.com/scottconverse/stack/blob/master/LICENSE">MIT License</a>
     </div>
     <div>Released under the MIT License.</div>
   </div>

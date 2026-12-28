@@ -2,6 +2,8 @@
 
 # stack · v1.1.2
 
+This archived first-generation Claude Code tool bundle is read-only and superseded by claude-hook-kit and dev-rigor-stack-lite. [A Fork Commons project](https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record).
+
 **One skill to install them all.**
 
 `/stack` installs [Longhand](https://github.com/Wynelson94/longhand),
